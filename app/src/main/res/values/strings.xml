@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">pr16_2_kaigorodov</string>
+    <string name="hi">Добро пожаловать!</string>
+    <string name="log">Войти</string>
+    <string name="email">Email</string>
+    <string name="pass">Пароль</string>
+    <string name="save_info">Сохраненная информация</string>
+    <string name="no_inf">Нет сохраненных данных</string>
+    <string name="txt">Введите текст</string>
+</resources>
